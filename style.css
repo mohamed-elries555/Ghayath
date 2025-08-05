@@ -1,0 +1,34 @@
+#main-header{
+    text-align: center;
+}
+
+
+.image{
+    text-align: center;
+}
+
+
+.stars{
+    background-color: darkseagreen;
+    text-align: center;
+}
+
+
+body{
+    background-color: rgb(233, 167, 122);
+    align-content: center;
+    text-align: center;
+}
+
+
+.universe{
+    background-color: burlywood;
+    color: cadetblue;
+    text-align: center;
+}
+
+
+.ul{
+   align-content: center;
+   text-align: center;
+}
